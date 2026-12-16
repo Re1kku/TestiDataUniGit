@@ -6,7 +6,7 @@ tila: odottaa
 tagit: [tagi 1, tagi 2]
 maara: 4
 paivamaara: 2026-10-25
-arvio: 3
+arvio: 4
 linkki: https://github.com/Re1kku/UniGit
 liittyy: [esimerkki-2]
 ---

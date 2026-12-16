@@ -1,0 +1,4 @@
+---
+merkki: Uusiauto
+malli: Testi
+---

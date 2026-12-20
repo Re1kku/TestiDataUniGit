@@ -4,7 +4,7 @@ kategoria: Kategoria A
 alakategoria: Alakategoria A1
 tila: odottaa
 tagit: [tagi 1, tagi 2]
-maara: 3
+maara: 6
 paivamaara: 2026-10-25
 arvio: 4
 linkki: https://github.com/Re1kku/UniGit
